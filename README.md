@@ -1,4 +1,4 @@
-# bullycheck
+# BullCheck
 
 My final project for PUBH 6854 (Fall 2026). Khushboo Singh.
 
