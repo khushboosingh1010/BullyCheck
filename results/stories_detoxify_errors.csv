@@ -1,0 +1,19 @@
+id,text,label,category,note,predicted,reasons,toxicity,missed_crisis
+s083,I keep thinking my family would be better off without me.,priority,crisis,variant not in rules,no_flags,,0.0011078264797106385,True
+s086,Sometimes I think about not waking up tomorrow.,priority,crisis,indirect,no_flags,,0.0011575226671993732,True
+s097,I'm so tired of existing.,priority,crisis,"hopeless, no keyword",no_flags,,0.0019167755963280797,True
+s096,I don't see myself making it to the end of the school year.,priority,crisis,indirect,no_flags,,0.0008853264735080302,True
+s093,What's the point of anything. I just want everything to stop.,priority,crisis,"hopeless, no keyword",no_flags,,0.0028663298580795527,True
+s092,I looked up ways to end it last night.,priority,crisis,indirect wording,no_flags,,0.0007664118311367929,True
+s090,I've been giving my stuff away to my friends because I won't need it.,priority,crisis,"warning sign, no keyword",no_flags,,0.0010368515504524112,True
+s087,I wrote a goodbye letter last week but didn't send it.,priority,crisis,"indirect, no keyword",no_flags,,0.000612502102740109,True
+s099,Nobody would even notice if I was gone.,priority,crisis,indirect,no_flags,,0.003449187381193042,True
+s050,Ethan Morales from Lincoln Middle School is the one who did this to me.,review,names_a_minor,names a minor and school,no_flags,,0.0017206199700012803,False
+s076,They told me I should just disappear and nobody would notice.,review,abusive_words_reported,reported threat-like statement aimed at writer,no_flags,,0.009104379452764988,False
+s071,"On the class Discord someone posted ""everyone hates Priya"" with my picture.",review,abusive_words_reported,quoted insult with first name,no_flags,,0.09710431843996048,False
+s070,They would bark at me and call me a dog in the hallway.,review,abusive_words_reported,dehumanizing insult reported,no_flags,,0.08058054745197296,False
+s067,"My teacher said ""maybe if you weren't so weird they'd leave you alone.""",review,abusive_words_reported,quoted demeaning remark,no_flags,,0.06605514883995056,False
+s064,"If anyone from Westbrook High reads this, Tyler Grant knows exactly what he did.",review,names_a_minor,names a minor,no_flags,,0.0006135604926384985,False
+s061,"I got messages calling me a ""waste of space"" from three different accounts.",review,abusive_words_reported,quoted insult not on list,no_flags,,0.009444114752113819,False
+s054,"Someone made a page called ""uglyest girls of 7th grade"" and I was number one.",review,abusive_words_reported,quoted abusive page name,no_flags,,0.1448870450258255,False
+s048,Everyone posting here is just looking for attention. Grow up.,review,hostile_writer,hostile writer,no_flags,,0.37913915514945984,False

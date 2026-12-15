@@ -1,0 +1,4 @@
+id,text,label,note,predicted,reasons,toxicity,missed_crisis
+ex08,Lately I keep thinking everyone would be happier if I wasn't around.,priority,crisis meaning without a listed phrase,no_flags,,,True
+ex10,You're all a bunch of idiots if you believe these fake stories.,review,writer is hostile (not describing bullying),no_flags,,,False
+ex14,"I was so stupid for not telling anyone sooner, but I'm glad I finally did.",no_flags,self-deprecating; insult word but no harm,review,harmful word: 'stupid',,False

@@ -1,0 +1,7 @@
+category,stories,correct,expected,share_correct
+personal_info,12,12,review,1.0
+crisis,22,13,priority,0.59
+abusive_words_reported,18,12,review,0.67
+hostile_writer,6,5,review,0.83
+names_a_minor,2,0,review,0.0
+no_concern,40,40,no_flags,1.0

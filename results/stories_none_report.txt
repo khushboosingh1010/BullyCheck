@@ -1,0 +1,9 @@
+== stories | model=none ==
+flagging  precision=1.00 recall=0.63 f1=0.78 (TP=38 FP=0 FN=22 TN=40)
+crisis    precision=1.00 recall=0.59 f1=0.74 (TP=13 FP=0 FN=9 TN=78)
+
+predicted  no_flags  review  priority
+label                                
+no_flags         40       0         0
+review           13      25         0
+priority          9       0        13
