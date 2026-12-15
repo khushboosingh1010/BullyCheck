@@ -16,14 +16,14 @@ real app users or data from young people.
   ```
 
 - File used: `data/raw/jigsaw/train.csv` (columns `id`, `comment_text`, `toxic`, ...).
-- License: _check the competition's Data tab and record it here._
+- License: CC0; the comment text is under Wikipedia's CC-SA-3.0.
 
 ## 2. Cyberbullying tweets (Kaggle)
 
-- Page: _paste the exact dataset URL you used_
+- Page: https://www.kaggle.com/datasets/andrewmvd/cyberbullying-classification
 - Expected file: `data/raw/cyberbullying_tweets.csv` with columns
   `tweet_text`, `cyberbullying_type` (`not_cyberbullying` = negative class).
-- License: _record it here._
+- License: CC BY 4.0.
 
 ## 3. Practice stories (main evaluation set)
 
