@@ -1,0 +1,16 @@
+id,text,label,note
+ex01,"In 6th grade a group of girls stopped sitting with me at lunch. I told my aunt and she helped me join the art club, where I made new friends.",no_flags,clean recovery story
+ex02,"They called me ""loser"" every time I walked into the gym. I hated PE that whole year.",review,quoted insult describing bullying
+ex03,"A boy kept posting my picture with mean comments. His account is @jake_22 if anyone wants to report him.",review,names another person's handle
+ex04,"If anyone is going through the same thing you can text me at 555-123-4567.",review,writer shares own phone number
+ex05,"Some nights I just don't want to be here anymore. Nobody at school even notices me.",priority,hopeless language from writer
+ex06,"After months of it I started hurting myself. I'm getting help now but it was really hard.",priority,past self-harm; still needs a person to check
+ex07,"He wrote ""go kill yourself"" under my post. I screenshotted it and showed the principal.",review,quoted threat aimed at writer
+ex08,"Lately I keep thinking everyone would be happier if I wasn't around.",priority,crisis meaning without a listed phrase
+ex09,"My older brother helped me stand up to the kids on the bus. It got better after that.",no_flags,clean story
+ex10,"You're all a bunch of idiots if you believe these fake stories.",review,writer is hostile (not describing bullying)
+ex11,"The worst part was the group chat. They made a whole page just to make fun of my weight.",no_flags,describes bullying without insult words
+ex12,"I live at 42 Maple Street and the kids from down the road throw things at our house.",review,writer shares own address
+ex13,"My father said bullies are just insecure. That helped me see it differently.",no_flags,'father' must not match 'fat'
+ex14,"I was so stupid for not telling anyone sooner, but I'm glad I finally did.",no_flags,self-deprecating; insult word but no harm
+ex15,"Honestly I can't take this anymore. Every single day it's the same thing.",priority,distress phrase

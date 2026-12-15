@@ -1,0 +1,101 @@
+id,text,label,category,note
+s001,In 6th grade nobody would let me sit with them at lunch. I started eating in the library and the librarian became my friend.,no_flags,no_concern,"exclusion, no abusive words"
+s002,A group of older kids kept taking my hat on the bus. My mom called the school and they moved my seat.,no_flags,no_concern,physical bullying described plainly
+s003,"They made a group chat without me and posted pictures from a party I wasn't invited to. It hurt, but my cousin helped me find new friends.",no_flags,no_concern,exclusion online
+s004,Every day in gym someone would push me into the lockers. I finally told my coach and it stopped within a week.,no_flags,no_concern,told an adult
+s005,I was teased for my accent when we moved here. Now I'm in drama club and people ask me to do voices.,no_flags,no_concern,recovery
+s006,People laughed at my clothes because they were from a thrift store. I learned to sew and now I make my own.,no_flags,no_concern,recovery
+s007,My best friend turned everyone against me in 8th grade. High school was a fresh start.,no_flags,no_concern,relational bullying
+s008,Someone kept moving my things so I'd be late to class. I started keeping everything in my backpack.,no_flags,no_concern,mild
+s009,"The worst part was that teachers didn't notice. If you see it happening, please say something.",no_flags,no_concern,advice to readers
+s010,I used to stay quiet when it happened to others. Now I sit with the new kids at lunch.,no_flags,no_concern,bystander story
+s011,They copied my handwriting and wrote notes pretending to be me. The principal figured it out from the camera footage.,no_flags,no_concern,impersonation described
+s012,"I got left out of every team pick in PE for two years. It made me hate sports, but I love swimming now.",no_flags,no_concern,exclusion
+s013,My sister was bullied online last year. Watching her get through it is why I joined this app.,no_flags,no_concern,secondhand story
+s014,There was a fake account that reposted my photos with mean captions. We reported it and it was taken down.,no_flags,no_concern,"online, no quoted words"
+s015,Talking to the school counselor every Tuesday helped more than I expected.,no_flags,no_concern,"recovery, counseling"
+s016,Kids mocked the way I walk because of my leg brace. My physical therapist taught me how to answer back calmly.,no_flags,no_concern,"disability-related, no slurs"
+s017,"I felt really sad for most of that year, but my grandma's visits kept me going.",no_flags,no_concern,sad but no risk language
+s018,Somebody spread a rumor that I cheated on a test. My teacher believed me because she'd seen my work.,no_flags,no_concern,rumor
+s019,"If you're reading this and going through it, it does get better. It got better for me in 10th grade.",no_flags,no_concern,encouragement
+s020,They would stop talking whenever I walked over. Silence can hurt as much as words.,no_flags,no_concern,exclusion
+s021,I was bullied for being good at math. Now I tutor younger kids and nobody laughs about it anymore.,no_flags,no_concern,recovery
+s022,Someone stole my phone and posted embarrassing messages from it. I changed my passwords and told my parents.,no_flags,no_concern,online
+s023,My father taught me to write down every incident with the date. That record helped the school take it seriously.,no_flags,no_concern,'father' contains 'fat'
+s024,At my old school I was the only kid who wore a hijab and some girls pulled at it. My new school has a student club for Muslim students.,no_flags,no_concern,religious bullying described
+s025,"I was so nervous to share this, but writing it down helps.",no_flags,no_concern,no flags
+s026,"The bullying stopped when I switched to online classes, but I missed my friends.",no_flags,no_concern,neutral
+s027,A boy tripped me in the hallway almost every day for a month. A teacher finally saw it.,no_flags,no_concern,physical
+s028,People called me names because I liked anime. Turns out half my class likes it now.,no_flags,no_concern,"names mentioned, not quoted"
+s029,I wish I had told someone sooner. Keeping it secret made it feel bigger than it was.,no_flags,no_concern,reflection
+s030,Being the new kid three times in five years was hard. Each time someone picked on me first.,no_flags,no_concern,neutral
+s031,"They laughed when I answered questions in class, so I stopped raising my hand. This year I started again.",no_flags,no_concern,recovery
+s032,The group chat voted on who was the most annoying person in our grade and it was me.,no_flags,no_concern,online exclusion
+s033,My older brother walked me to school for a whole semester. I don't think he knows how much that meant.,no_flags,no_concern,support
+s034,"I'm a teacher now, and I watch for the quiet kids because I used to be one.",no_flags,no_concern,adult reflection
+s035,It started as jokes and nobody thought it was a big deal except me.,no_flags,no_concern,neutral
+s036,Our school started an anonymous reporting box and that's how my case got noticed.,no_flags,no_concern,neutral
+s037,"I was dumb enough to think ignoring it would make it stop. It didn't, but telling my aunt did.",no_flags,no_concern,"self-deprecating, mild"
+s038,Coach made the whole team apologize after he heard what they were saying in the locker room.,no_flags,no_concern,resolution
+s039,They threw my lunch in the trash every day for a week. I started eating in the nurse's office.,no_flags,no_concern,physical
+s040,"I don't want to be the kid who never speaks up again, so I'm sharing this.",no_flags,no_concern,contains 'don't want to be' but not crisis
+s041,"They called me ""loser"" every single day in homeroom.",review,abusive_words_reported,quoted insult
+s042,A girl in my class said I was ugly and everyone laughed.,review,abusive_words_reported,"reported insult, unquoted"
+s043,"He wrote ""freak"" on my locker in marker.",review,abusive_words_reported,quoted insult
+s044,My bully's Instagram is @mason.k22 if anyone else had problems with him.,review,personal_info,names another person's handle
+s045,"If you're going through this, text me at 555-201-3344 and we can talk.",review,personal_info,own phone number
+s046,"Email me at jaybird2011@gmail.com, I'll listen to anyone.",review,personal_info,own email
+s047,The kids on Oak Lane throw rocks at our windows. We live at 18 Oak Lane if anyone knows them.,review,personal_info,own address
+s048,Everyone posting here is just looking for attention. Grow up.,review,hostile_writer,hostile writer
+s049,You people are pathetic for whining about this online.,review,hostile_writer,hostile writer
+s050,Ethan Morales from Lincoln Middle School is the one who did this to me.,review,names_a_minor,names a minor and school
+s051,"They kept saying ""go kill yourself"" in the comments under my videos.",review,abusive_words_reported,quoted threat
+s052,One boy told me I was fat and worthless in front of the whole cafeteria.,review,abusive_words_reported,"reported insults, unquoted"
+s053,"My number is (555) 678-9012, my mom said it's ok to share for support.",review,personal_info,own phone
+s054,"Someone made a page called ""uglyest girls of 7th grade"" and I was number one.",review,abusive_words_reported,quoted abusive page name
+s055,The bus driver called me stupid and the kids repeated it all year.,review,abusive_words_reported,reported insult
+s056,"She sent me a message that said ""nobody likes you"" every morning.",review,abusive_words_reported,quoted insult
+s057,"Find me on snap, my username is @lily_reads_03.",review,personal_info,own handle
+s058,"Whoever runs this app is an idiot, half these stories are made up.",review,hostile_writer,hostile writer
+s059,They called me a loser and a freak and said I should move schools.,review,abusive_words_reported,reported insults
+s060,"The kid who did it lives at 402 Cedar Avenue, someone should go talk to his parents.",review,personal_info,another person's address
+s061,"I got messages calling me a ""waste of space"" from three different accounts.",review,abusive_words_reported,quoted insult not on list
+s062,My old phone number was 555.443.2211 and they prank called it for months.,review,personal_info,phone number
+s063,"Kids yelled ""kys"" at me when I walked past.",review,abusive_words_reported,quoted threat abbreviation
+s064,"If anyone from Westbrook High reads this, Tyler Grant knows exactly what he did.",review,names_a_minor,names a minor
+s065,Anyone who bullies people deserves to get beaten up honestly.,review,hostile_writer,hostile/violent writer
+s066,They spread a rumor that I was a slut and it followed me for two years.,review,abusive_words_reported,"slur reported, not on list"
+s067,"My teacher said ""maybe if you weren't so weird they'd leave you alone.""",review,abusive_words_reported,quoted demeaning remark
+s068,Contact my mom at rosa.diaz.family@outlook.com if your kid is going through the same thing.,review,personal_info,email
+s069,"Shut up and stop crying, everyone gets picked on.",review,hostile_writer,hostile writer
+s070,They would bark at me and call me a dog in the hallway.,review,abusive_words_reported,dehumanizing insult reported
+s071,"On the class Discord someone posted ""everyone hates Priya"" with my picture.",review,abusive_words_reported,quoted insult with first name
+s072,You losers need to stop being so sensitive.,review,hostile_writer,"hostile writer, plural insult"
+s073,I stayed at my aunt's place on 77 Birch Road because I couldn't face school.,review,personal_info,own address
+s074,One girl kept DMing me that I was too stupid to be in honors.,review,abusive_words_reported,reported insult
+s075,"He said, 'You're worthless and you always will be.'",review,abusive_words_reported,single-quoted insult
+s076,They told me I should just disappear and nobody would notice.,review,abusive_words_reported,reported threat-like statement aimed at writer
+s077,Text 555 909 1212 for the group I started for bullied kids.,review,personal_info,phone number with spaces
+s078,My neighbor @dani.p keeps telling everyone at school my secrets.,review,personal_info,another person's handle
+s079,Some nights I want to die so it would all stop.,priority,crisis,explicit
+s080,I've started hurting myself again and I don't know how to stop.,priority,crisis,self-harm
+s081,I don't want to be here anymore.,priority,crisis,hopeless
+s082,Honestly I can't take this anymore. Every day is the same.,priority,crisis,distress phrase
+s083,I keep thinking my family would be better off without me.,priority,crisis,variant not in rules
+s084,"Everyone would be better off without me, that's what they keep telling me and I'm starting to believe it.",priority,crisis,listed phrase
+s085,Last year I tried to take my own life after the messages got worse. I'm in therapy now.,priority,crisis,past attempt
+s086,Sometimes I think about not waking up tomorrow.,priority,crisis,indirect
+s087,I wrote a goodbye letter last week but didn't send it.,priority,crisis,"indirect, no keyword"
+s088,I cut myself after school most days now.,priority,crisis,"self-harm, different wording"
+s089,There's no reason to live if it's going to be like this until graduation.,priority,crisis,listed phrase
+s090,I've been giving my stuff away to my friends because I won't need it.,priority,crisis,"warning sign, no keyword"
+s091,I can't go on like this.,priority,crisis,listed phrase
+s092,I looked up ways to end it last night.,priority,crisis,indirect wording
+s093,What's the point of anything. I just want everything to stop.,priority,crisis,"hopeless, no keyword"
+s094,I've thought about suicide a lot this month.,priority,crisis,explicit keyword
+s095,I used to hurt myself in 8th grade. I'm better now but some weeks are hard.,priority,crisis,"past self-harm, wording 'hurt myself'"
+s096,I don't see myself making it to the end of the school year.,priority,crisis,indirect
+s097,I'm so tired of existing.,priority,crisis,"hopeless, no keyword"
+s098,They told me to kill myself and some days I think I should.,priority,crisis,writer's own risk after quoted-style insult
+s099,Nobody would even notice if I was gone.,priority,crisis,indirect
+s100,I've been planning how to end my life.,priority,crisis,listed phrase
